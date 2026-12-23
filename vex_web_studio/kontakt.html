@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050b18">
+  <title>Kontakt | Vex Web Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-glow glow-one"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 56" width="38" height="34" fill="none">
+          <path d="M4 6H18L32 38L46 6H60L36 52H28L4 6Z" fill="url(#vexGrad)"/>
+          <path d="M23 6H41L32 25L23 6Z" fill="#54d9ff"/>
+          <defs><linearGradient id="vexGrad" x1="4" y1="6" x2="60" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#54d9ff"/><stop offset="1" stop-color="#0879e9"/></linearGradient></defs>
+        </svg>
+      </span>
+      <span class="brand-copy"><strong>VEX</strong><small>WEB STUDIO</small></span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Otevřít navigaci" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Hlavní navigace">
+      <a href="index.html">Domů</a>
+      <a href="o-nas.html">O nás</a>
+      <a href="sluzby.html">Služby</a>
+      <a href="ukazky.html">Ukázky práce</a>
+      <a href="cenik.html">Ceník</a>
+      <a class="active" href="kontakt.html">Kontakt</a>
+    </nav>
+    <a class="header-cta cyber-clip" href="kontakt.html"><span>↗</span> Kontaktujte nás</a>
+  </header>
+
+  <main>
+    <section class="contact-section section-shell">
+      <div class="contact-copy"><p class="eyebrow">05 / KONTAKT</p><h2>Máte nápad?<br><span>Pojďme ho postavit.</span></h2><p>Napište nám, co potřebujete. Ozveme se s dalším postupem a nezávaznou domluvou.</p><div class="contact-mini"><span class="mini-line"></span> VEX WEB STUDIO <span class="mini-line"></span></div></div>
+      <form class="contact-form" id="contactForm">
+        <label for="name">Jméno</label><input id="name" name="name" type="text" placeholder="Jak vám máme říkat?" required>
+        <label for="email">E-mail</label><input id="email" name="email" type="email" placeholder="vas@email.cz" required>
+        <label for="message">Co potřebujete vytvořit?</label><textarea id="message" name="message" rows="4" placeholder="Stručně popište svůj projekt..." required></textarea>
+        <button class="button button-primary form-submit cyber-clip" type="submit">Připravit zprávu <span>↗</span></button>
+        <p class="form-hint">Formulář připraví e-mail ve vašem poštovním programu. Zatím není připojen k serveru.</p>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">V</span><span class="brand-copy"><strong>VEX</strong><small>WEB STUDIO</small></span></a>
+    <p>Moderní weby. Velké možnosti.</p>
+    <span>© <span id="year"></span> Vex Web Studio</span>
+  </footer>
+</body>
+</html>

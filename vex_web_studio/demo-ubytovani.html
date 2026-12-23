@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Postel pod nebesy | Ubytování Břežany I</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f7; --text: #2c2a28; --accent: #a38a6a; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { padding: 30px 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eae5de; }
+    .logo { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 700; color: var(--accent); text-decoration: none; }
+    .nav a { margin-left: 20px; text-decoration: none; color: var(--text); font-size: 14px; }
+    .hero { text-align: center; padding: 100px 20px; background: linear-gradient(rgba(250,249,247,0.9), rgba(250,249,247,0.9)), url('https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80') center/cover; }
+    .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(40px, 6vw, 64px); margin-bottom: 20px; }
+    .hero p { max-width: 600px; margin: 0 auto 30px; color: #555; }
+    .btn { display: inline-block; padding: 12px 30px; background: var(--accent); color: white; text-decoration: none; border-radius: 4px; font-weight: 500; }
+    .rooms { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding: 80px 5%; max-width: 1200px; margin: 0 auto; }
+    .room-card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+    .room-card img { width: 100%; height: 200px; object-fit: cover; border-radius: 4px; margin-bottom: 15px; }
+    .room-card h3 { font-family: 'Playfair Display', serif; font-size: 20px; margin-bottom: 10px; }
+    .price { color: var(--accent); font-weight: bold; font-size: 18px; margin-bottom: 15px; }
+    footer { text-align: center; padding: 40px; border-top: 1px solid #eae5de; margin-top: 40px; font-size: 14px; color: #777; }
+    .demo-bar { background: #08a9ff; color: white; text-align: center; padding: 10px; font-size: 13px; font-weight: bold; position: fixed; bottom: 0; width: 100%; z-index: 100; }
+    .demo-bar a { color: white; text-decoration: underline; margin-left: 15px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#" class="logo">Postel pod nebesy</a>
+    <nav class="nav">
+      <a href="#ubytovani">Ubytování</a>
+      <a href="#cenik">Ceník</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Klid a odpočinek v Břežanech</h1>
+    <p>Rodinné ubytování s atmosférou, kde zapomenete na stres. Ideální výchozí bod pro vaše výlety do okolí i ničím nerušený relax.</p>
+    <a href="#kontakt" class="btn">Ověřit volné termíny</a>
+  </section>
+
+  <section class="rooms" id="ubytovani">
+    <div class="room-card">
+      <img src="https://images.unsplash.com/photo-1560067174-c5a3a8f37060?auto=format&fit=crop&w=600&q=80" alt="Pokoj">
+      <h3>Dvoulůžkový pokoj Standard</h3>
+      <div class="price">Od 1 200 Kč / noc</div>
+      <p>Pohodlný pokoj s vlastní koupelnou, Wi-Fi připojením a výhledem do zahrady.</p>
+    </div>
+    <div class="room-card">
+      <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=600&q=80" alt="Apartmán">
+      <h3>Rodinný apartmán</h3>
+      <div class="price">Od 2 400 Kč / noc</div>
+      <p>Prostorný apartmán s plně vybavenou kuchyňkou, oddělenou ložnicí a terasou.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Postel pod nebesy, Břežany I. | Vytvořeno pomocí Vex Web Studio</p>
+  </footer>
+
+  <div class="demo-bar">
+    Toto je ukázkový demo web vytvořený pro portfolio Vex Web Studio. <a href="ukazky.html">Zavřít ukázku</a>
+  </div>
+
+</body>
+</html>

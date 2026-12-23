@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050b18">
+  <title>Ceník | Vex Web Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-glow glow-two"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 56" width="38" height="34" fill="none">
+          <path d="M4 6H18L32 38L46 6H60L36 52H28L4 6Z" fill="url(#vexGrad)"/>
+          <path d="M23 6H41L32 25L23 6Z" fill="#54d9ff"/>
+          <defs><linearGradient id="vexGrad" x1="4" y1="6" x2="60" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#54d9ff"/><stop offset="1" stop-color="#0879e9"/></linearGradient></defs>
+        </svg>
+      </span>
+      <span class="brand-copy"><strong>VEX</strong><small>WEB STUDIO</small></span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Otevřít navigaci" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Hlavní navigace">
+      <a href="index.html">Domů</a>
+      <a href="o-nas.html">O nás</a>
+      <a href="sluzby.html">Služby</a>
+      <a href="ukazky.html">Ukázky práce</a>
+      <a class="active" href="cenik.html">Ceník</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <a class="header-cta cyber-clip" href="kontakt.html"><span>↗</span> Kontaktujte nás</a>
+  </header>
+
+  <main>
+    <section class="pricing-section">
+      <div class="section-shell">
+        <div class="section-heading section-heading-row">
+          <div><p class="eyebrow">04 / CENÍK</p><h2>Jednoduše a <span>transparentně.</span></h2></div>
+          <p class="section-intro">Každý projekt je jiný. Finální cenu stanovíme podle rozsahu a potřeb.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card"><span class="price-label">START</span><h3>Jednostránkový web</h3><p>Pro jednotlivce a menší služby, které potřebují být vidět online.</p><ul><li>Jedna přehledná stránka</li><li>Kontaktní údaje</li><li>Responzivní zobrazení</li></ul><a href="kontakt.html" class="price-link">Nezávazně poptat <span>→</span></a></article>
+          <article class="price-card price-featured"><span class="price-label">FIREMNÍ PREZENTACE</span><h3>Firemní web</h3><p>Více prostoru pro představení firmy, služeb a ukázek práce.</p><ul><li>Více obsahových sekcí</li><li>Galerie nebo reference</li><li>Kontaktní formulář</li></ul><a href="kontakt.html" class="price-link">Nezávazně poptat <span>→</span></a></article>
+          <article class="price-card"><span class="price-label">NA MÍRU</span><h3>Individuální řešení</h3><p>Pro projekty se specifickými funkcemi nebo požadavky.</p><ul><li>Individuální návrh</li><li>Rozšířené funkce dle dohody</li><li>Rozsah podle zadání</li></ul><a href="kontakt.html" class="price-link">Nezávazně poptat <span>→</span></a></article>
+        </div>
+        <p class="pricing-note">Ceny zatím stanovujeme individuálně. Před zahájením každé zakázky dostanete jasnou nabídku.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">V</span><span class="brand-copy"><strong>VEX</strong><small>WEB STUDIO</small></span></a>
+    <p>Moderní weby. Velké možnosti.</p>
+    <span>© <span id="year"></span> Vex Web Studio</span>
+  </footer>
+</body>
+</html>
