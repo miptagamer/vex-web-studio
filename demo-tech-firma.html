@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEXUS | Technologická firma</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #09090b; --panel: #18181b; --accent: #3b82f6; --text: #f4f4f5; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { padding: 25px 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #27272a; }
+    .logo { font-size: 24px; font-weight: 800; color: #fff; text-decoration: none; letter-spacing: -1px; }
+    .logo span { color: var(--accent); }
+    .nav a { margin-left: 25px; text-decoration: none; color: #a1a1aa; font-size: 14px; font-weight: 600; transition: color 0.2s; }
+    .nav a:hover { color: #fff; }
+    .hero { text-align: center; padding: 120px 20px; background: radial-gradient(circle at center, #1e3a8a25 0%, transparent 60%); }
+    .tag { display: inline-block; padding: 6px 14px; background: #1e3a8a40; border: 1px solid #3b82f640; color: #60a5fa; border-radius: 20px; font-size: 12px; font-weight: 600; margin-bottom: 20px; }
+    .hero h1 { font-size: clamp(40px, 6vw, 64px); font-weight: 800; letter-spacing: -2px; line-height: 1.1; margin-bottom: 20px; }
+    .hero p { color: #a1a1aa; max-width: 550px; margin: 0 auto 40px; font-size: 18px; }
+    .btn-primary { padding: 14px 30px; background: var(--accent); color: white; text-decoration: none; border-radius: 6px; font-weight: 600; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 0 5% 100px; max-width: 1200px; margin: 0 auto; }
+    .feature-card { background: var(--panel); padding: 40px; border-radius: 12px; border: 1px solid #27272a; }
+    .feature-icon { width: 48px; height: 48px; background: #3b82f620; color: #3b82f6; border-radius: 10px; display: grid; place-items: center; font-size: 24px; font-weight: bold; margin-bottom: 20px; }
+    .feature-card h3 { margin-bottom: 10px; font-size: 20px; }
+    .feature-card p { color: #a1a1aa; font-size: 14px; }
+    .demo-bar { background: #08a9ff; color: white; text-align: center; padding: 10px; font-size: 13px; font-weight: bold; position: fixed; bottom: 0; width: 100%; z-index: 100; }
+    .demo-bar a { color: white; text-decoration: underline; margin-left: 15px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#" class="logo">NEXUS<span>.</span></a>
+    <nav class="nav"><a href="#">Platforma</a><a href="#">Řešení</a><a href="#">Kontakt</a></nav>
+  </header>
+  <section class="hero">
+    <div class="tag">Nová generace IT řešení</div>
+    <h1>Zrychlete svůj růst<br>s moderní technologií.</h1>
+    <p>Poskytujeme bezpečné, rychlé a škálovatelné řešení pro firmy, které chtějí být o krok napřed.</p>
+    <a href="#" class="btn-primary">Začít spolupráci</a>
+  </section>
+  <section class="features">
+    <div class="feature-card"><div class="feature-icon">⚡</div><h3>Maximální rychlost</h3><p>Optimalizovaná infrastruktura pro bleskové načítání vašich dat bez výpadků.</p></div>
+    <div class="feature-card"><div class="feature-icon">🔒</div><h3>Pokročilé zabezpečení</h3><p>Šifrování a ochrana dat podle nejnovějších standardů pro váš klidný spánek.</p></div>
+    <div class="feature-card"><div class="feature-icon">⚙</div><h3>Snadná integrace</h3><p>Propojíme naše systémy s nástroji, které vaše firma už dávno používá.</p></div>
+  </section>
+  <div class="demo-bar">Toto je ukázkový demo web vytvořený pro portfolio Vex Web Studio. <a href="ukazky.html">Zavřít ukázku</a></div>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vex Web Studio – moderní webové stránky pro malé firmy, živnostníky a projekty.">
+  <meta name="theme-color" content="#050b18">
+  <title>Vex Web Studio | Domů</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html" aria-label="Vex Web Studio – domů">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 56" width="38" height="34" fill="none">
+          <path d="M4 6H18L32 38L46 6H60L36 52H28L4 6Z" fill="url(#vexGrad)"/>
+          <path d="M23 6H41L32 25L23 6Z" fill="#54d9ff"/>
+          <defs>
+            <linearGradient id="vexGrad" x1="4" y1="6" x2="60" y2="52" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#54d9ff"/><stop offset="1" stop-color="#0879e9"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </span>
+      <span class="brand-copy"><strong>VEX</strong><small>WEB STUDIO</small></span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Otevřít navigaci" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Hlavní navigace">
+      <a class="active" href="index.html">Domů</a>
+      <a href="o-nas.html">O nás</a>
+      <a href="sluzby.html">Služby</a>
+      <a href="ukazky.html">Ukázky práce</a>
+      <a href="cenik.html">Ceník</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <a class="header-cta cyber-clip" href="kontakt.html"><span>↗</span> Kontaktujte nás</a>
+  </header>
+
+  <main>
+    <section class="hero section-shell">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> WEBOVÁ ŘEŠENÍ NOVÉ GENERACE</p>
+        <h1><span>VEX</span><br><em>WEB STUDIO</em></h1>
+        <p class="hero-subtitle">Moderní weby. <strong>Velké možnosti.</strong></p>
+        <p class="hero-description">Tvoříme přehledné a moderní webové stránky, které pomáhají představit vaše služby a oslovit nové zákazníky.</p>
+        <div class="hero-actions">
+          <a class="button button-primary cyber-clip" href="ukazky.html">Prohlédnout ukázky <span>↗</span></a>
+          <a class="button button-ghost cyber-clip" href="kontakt.html">Nezávazná poptávka</a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> NÁPAD → NÁVRH → HOTOVÝ WEB</div>
+      </div>
+
+      <div class="hero-visual" aria-label="Futuristická ukázka webového rozhraní">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="visual-cross cross-a">+</div><div class="visual-cross cross-b">+</div>
+        <div class="visual-card card-back"><span class="tiny-label">DIGITAL EXPERIENCE</span><div class="fake-lines"><i></i><i></i><i></i></div></div>
+        <div class="visual-card card-front">
+          <div class="window-top"><span></span><span></span><span></span><b>VEX / PREVIEW</b></div>
+          <div class="screen-content">
+            <div class="screen-logo">&lt;/&gt; <span>VEX</span></div>
+            <div class="screen-title">Moderní design<br><strong>pro váš byznys.</strong></div>
+            <div class="screen-button">ZOBRAZIT <b>↗</b></div>
+            <div class="screen-bars"><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <div class="floating-tag tag-top"><span class="tag-icon">⌘</span><span><b>Čistý design</b><small>Každý detail má smysl</small></span></div>
+        <div class="floating-tag tag-bottom"><span class="tag-icon">↗</span><span><b>Responzivní web</b><small>Mobil · tablet · počítač</small></span></div>
+        <div class="visual-ring"></div>
+      </div>
+      <div class="hero-bottom-line"><span></span><small>VEX WEB STUDIO</small><span></span><small>EST. 2026</small></div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">V</span><span class="brand-copy"><strong>VEX</strong><small>WEB STUDIO</small></span></a>
+    <p>Moderní weby. Velké možnosti.</p>
+    <span>© <span id="year"></span> Vex Web Studio</span>
+  </footer>
+</body>
+</html>

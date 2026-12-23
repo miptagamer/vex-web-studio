@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>STUDIO FORM | Osobní značka</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #f5eedc; --text: #2b2b25; --brand: #a69a82; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    header { padding: 40px 5%; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600; color: var(--text); text-decoration: none; letter-spacing: 2px; }
+    .nav a { margin-left: 30px; text-decoration: none; color: var(--text); font-size: 13px; text-transform: uppercase; letter-spacing: 1px; }
+    .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; padding: 60px 5% 100px; max-width: 1200px; margin: 0 auto; align-items: center; }
+    .hero-content h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(40px, 5vw, 60px); line-height: 1.1; margin-bottom: 25px; }
+    .hero-content p { color: #5c5c53; font-size: 16px; margin-bottom: 35px; max-width: 400px; }
+    .btn { display: inline-block; padding: 14px 35px; background: var(--text); color: #fff; text-decoration: none; border-radius: 50px; font-size: 14px; font-weight: 500; }
+    .hero-image img { width: 100%; border-radius: 200px 200px 0 0; object-fit: cover; height: 500px; box-shadow: 0 20px 40px rgba(0,0,0,0.08); }
+    .services { background: #fff; padding: 100px 5%; text-align: center; }
+    .services h2 { font-family: 'Space Grotesk', sans-serif; font-size: 36px; margin-bottom: 50px; }
+    .service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; max-width: 1000px; margin: 0 auto; }
+    .service-card { padding: 30px; border: 1px solid #e8e2d3; border-radius: 10px; }
+    .service-card h3 { margin-bottom: 15px; font-family: 'Space Grotesk', sans-serif; }
+    .service-card p { font-size: 14px; color: #666; }
+    .demo-bar { background: #08a9ff; color: white; text-align: center; padding: 10px; font-size: 13px; font-weight: bold; position: fixed; bottom: 0; width: 100%; z-index: 100; }
+    .demo-bar a { color: white; text-decoration: underline; margin-left: 15px; }
+    @media (max-width: 768px) { .hero { grid-template-columns: 1fr; text-align: center; padding-top: 20px; } .hero-content p { margin: 0 auto 35px; } .nav { display: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#" class="logo">STUDIO FORM</a>
+    <nav class="nav"><a href="#">O mně</a><a href="#">Služby</a><a href="#">Kontakt</a></nav>
+  </header>
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Design, který dává smysl.</h1>
+      <p>Pomáhám malým značkám a živnostníkům najít jejich vizuální tvář. Tvořím s důrazem na detail a účel.</p>
+      <a href="#" class="btn">Prohlédnout portfolio</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" alt="Portrét">
+    </div>
+  </section>
+  <section class="services">
+    <h2>S čím vám mohu pomoci</h2>
+    <div class="service-grid">
+      <div class="service-card"><h3>Konzultace</h3><p>Probereme vaši vizi a najdeme směr, kterým by se měla vaše značka ubírat.</p></div>
+      <div class="service-card"><h3>Vizuální identita</h3><p>Návrh loga, barevné palety a kompletního stylu vaší prezentace.</p></div>
+      <div class="service-card"><h3>Realizace</h3><p>Uvedení návrhů do praxe – od vizitek až po grafiku na sociální sítě.</p></div>
+    </div>
+  </section>
+  <div class="demo-bar">Toto je ukázkový demo web vytvořený pro portfolio Vex Web Studio. <a href="ukazky.html">Zavřít ukázku</a></div>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050b18">
+  <title>Ukázky práce | Vex Web Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-glow glow-one"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 56" width="38" height="34" fill="none">
+          <path d="M4 6H18L32 38L46 6H60L36 52H28L4 6Z" fill="url(#vexGrad)"/>
+          <path d="M23 6H41L32 25L23 6Z" fill="#54d9ff"/>
+          <defs><linearGradient id="vexGrad" x1="4" y1="6" x2="60" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#54d9ff"/><stop offset="1" stop-color="#0879e9"/></linearGradient></defs>
+        </svg>
+      </span>
+      <span class="brand-copy"><strong>VEX</strong><small>WEB STUDIO</small></span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Otevřít navigaci" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Hlavní navigace">
+      <a href="index.html">Domů</a>
+      <a href="o-nas.html">O nás</a>
+      <a href="sluzby.html">Služby</a>
+      <a class="active" href="ukazky.html">Ukázky práce</a>
+      <a href="cenik.html">Ceník</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <a class="header-cta cyber-clip" href="kontakt.html"><span>↗</span> Kontaktujte nás</a>
+  </header>
+
+  <main>
+    <section class="content-section section-shell">
+      <div class="section-heading section-heading-row">
+        <div><p class="eyebrow">03 / UKÁZKY PRÁCE</p><h2>Design, který <span>má směr.</span></h2></div>
+        <p class="section-intro">Ukázkové koncepty vzhledu. Kliknutím si prohlédnete demo verzi.</p>
+      </div>
+      <div class="work-grid">
+        
+        <!-- První ukázka (Ubytování Břežany) -->
+        <a href="demo-ubytovani.html" style="display: block;">
+          <article class="work-card work-one">
+            <div class="work-art art-cafe" style="background: linear-gradient(135deg, #eaddcc, #b8a087 55%, #6a5a4a);">
+              <div class="art-window" style="background: #faf9f7; color: #2c2a28;">
+                <span>UBYTOVÁNÍ</span>
+                <b style="font-family: 'Playfair Display', serif; font-size: 32px;">Postel pod<br>nebesy.</b>
+                <small>RELAX · PŘÍRODA</small>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div>
+                <span>UKÁZKA PRO KLIENTA</span>
+                <h3>Ubytování a služby</h3>
+              </div>
+              <span class="work-arrow">↗</span>
+            </div>
+          </article>
+        </a>
+
+        <!-- Druhá ukázka (Osobní značka) -->
+        <a href="demo-osobni-znacka.html" style="display: block;">
+          <article class="work-card work-two">
+            <div class="work-art art-craft">
+              <div class="craft-circle">STUDIO<br><b>FORM</b></div>
+              <div class="craft-caption">MADE WITH PURPOSE</div>
+            </div>
+            <div class="work-meta">
+              <div>
+                <span>UKÁZKA DESIGNU</span>
+                <h3>Osobní značka</h3>
+              </div>
+              <span class="work-arrow">↗</span>
+            </div>
+          </article>
+        </a>
+
+        <!-- Třetí ukázka (Technologická firma) -->
+        <a href="demo-tech-firma.html" style="display: block;">
+          <article class="work-card work-three">
+            <div class="work-art art-tech">
+              <div class="tech-panel">
+                <small>YOUR BUSINESS / ONLINE</small>
+                <b>Build<br>what's next<span>.</span></b>
+                <i>EXPLORE SERVICES ↗</i>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div>
+                <span>UKÁZKA DESIGNU</span>
+                <h3>Technologická firma</h3>
+              </div>
+              <span class="work-arrow">↗</span>
+            </div>
+          </article>
+        </a>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">V</span><span class="brand-copy"><strong>VEX</strong><small>WEB STUDIO</small></span></a>
+    <p>Moderní weby. Velké možnosti.</p>
+    <span>© <span id="year"></span> Vex Web Studio</span>
+  </footer>
+</body>
+</html>
